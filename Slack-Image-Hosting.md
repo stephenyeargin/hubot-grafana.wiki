@@ -3,4 +3,4 @@ If you are using the [Hubot Slack Adapter](https://github.com/slackapi/hubot-sla
 
 | Configuration Variable         | Required | Description                |
 | ------------------------------ | -------- | -------------------------- |
-| `HUBOT_SLACK_TOKEN`            | **Yes**  | Token to connect to Slack (already configured with adapter) |
+| `HUBOT_SLACK_TOKEN`            | **Yes**  | Token to connect to Slack (already configured with the adapter) |
