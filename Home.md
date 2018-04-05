@@ -9,6 +9,6 @@ Read: [How to integrate Hubot with Grafana](http://docs.grafana.org/tutorials/hu
 Select your strategy for hosting the generated images:
 
 - Link directly to Grafana (no additional configuration necessary)
-- [[Amazon S3]]
-- [[Slack]]
-- [[Rocket.Chat]]
+- [[Amazon S3|Amazon S3 Image Hosting]]
+- [[Slack|Slack Image Hosting]]
+- [[Rocket.Chat|Rocket.Chat Image Hosting]]
