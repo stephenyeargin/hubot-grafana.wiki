@@ -15,7 +15,7 @@ Graphs are downloaded to the box running **hubot-grafana** and then uploaded to 
 
 You most likely want to add an S3 Life Cycle Configuration that will "Permanently Delete" the graphs after 1 hour or 1 day, as appropriate for your organization.
 
-#### Hosting **hubot-grafana** _within_ AWS.
+## Hosting **hubot-grafana** _within_ AWS.
 
 EC2 IAM Roles will _not_ be used.  In order for your **hubot-grafana** to be allowed to store graphs in S3 that can be referenced via Slack or HipChat, the IAM user with the credentials you run **hubot-grafana** as should have an IAM user policy such as:
 
