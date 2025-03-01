@@ -9,9 +9,8 @@ Verify the following environment variables are set.
 
 | Configuration Variable         | Required | Description                |
 | ------------------------------ | -------- | -------------------------- |
-| `HUBOT_SLACK_APP_TOKEN`        | **Yes**  | Obtained from your configured Slack App (Hubot >= v5) |
-| `HUBOT_SLACK_BOT_TOKEN`        | **Yes**  | Created after you've installed the Slack App (Hubot >= v5) |
-| `HUBOT_SLACK_TOKEN`            | **Yes**  | Token to connect to Slack (already configured with the adapter) |
+| `HUBOT_SLACK_APP_TOKEN`        | **Yes**  | Obtained from your created Slack App |
+| `HUBOT_SLACK_BOT_TOKEN`        | **Yes**  | Obtained by install the created Slack App |
 
 ## Troubleshooting
 
