@@ -17,5 +17,5 @@ Verify the following environment variables are set.
 
 ### `An API error occurred: missing_scope`
 
-The default `@hubot-friends/hubot-slack` manifest may not include the necessary `files:write` scope. Update the `oauth_config.scopes.bot` to include `files:write`.
+The default `@hubot-friends/hubot-slack` manifest may not include the necessary `files:write` scope. Update the `oauth_config.scopes.bot` to include `files:write` and reinstall the app to your Workspace.
 
